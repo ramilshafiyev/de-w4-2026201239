@@ -43,7 +43,7 @@ def extract_day(day: str, per_page: int = 20) -> Path:
         page_count += 1
 
     logger.info("BRONZE_SAVED date=%s pages=%d total_items=%d dir=%s", day, page_count, total_items, out_dir)
-    return out_dir
+    return str(out_dir)
 
 
 if __name__ == "__main__":
