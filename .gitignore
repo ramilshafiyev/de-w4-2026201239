@@ -6,3 +6,5 @@ bronze/
 silver/
 gold/*.duckdb
 gold/*.duckdb.wal
+.airflow/
+.airflow_venv/

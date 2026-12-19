@@ -61,7 +61,7 @@ def transform_day(day: str) -> tuple[Path, Path]:
     print("\nGold cədvəli (önizləmə):")
     print(gold.to_string(index=False))
 
-    return silver_path, gold_path
+    return str(silver_path), str(gold_path)
 
 
 if __name__ == "__main__":
