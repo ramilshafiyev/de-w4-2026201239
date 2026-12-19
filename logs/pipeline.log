@@ -1,0 +1,26 @@
+2026-12-19 23:13:49,730 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 1, 'per_page': 20} attempt=1
+2026-12-19 23:13:51,771 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=1 items=20
+2026-12-19 23:13:51,773 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 2, 'per_page': 20} attempt=1
+2026-12-19 23:13:53,820 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=2 items=20
+2026-12-19 23:13:53,821 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 3, 'per_page': 20} attempt=1
+2026-12-19 23:13:55,862 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=3 items=20
+2026-12-19 23:13:55,864 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 4, 'per_page': 20} attempt=1
+2026-12-19 23:13:57,886 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=4 items=20
+2026-12-19 23:13:57,887 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 5, 'per_page': 20} attempt=1
+2026-12-19 23:13:59,939 | WARNING | http_client | RETRY status=429 attempt=1 wait_sec=2.468 retry_after=2.0
+2026-12-19 23:14:02,408 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 5, 'per_page': 20} attempt=2
+2026-12-19 23:14:04,436 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=5 items=20
+2026-12-19 23:14:04,438 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 6, 'per_page': 20} attempt=1
+2026-12-19 23:14:06,507 | WARNING | http_client | RETRY status=429 attempt=1 wait_sec=2.158 retry_after=2.0
+2026-12-19 23:14:08,665 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 6, 'per_page': 20} attempt=2
+2026-12-19 23:14:10,729 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=6 items=20
+2026-12-19 23:14:10,730 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 7, 'per_page': 20} attempt=1
+2026-12-19 23:14:12,771 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=7 items=20
+2026-12-19 23:14:12,772 | INFO | http_client | REQUEST url=http://localhost:8000/v1/readings params={'date': '2026-11-03', 'page': 8, 'per_page': 20} attempt=1
+2026-12-19 23:14:14,825 | INFO | http_client | RESPONSE status=200 date=2026-11-03 page=8 items=4
+2026-12-19 23:14:14,827 | INFO | extract | EXTRACT_DONE date=2026-11-03 final_page=8 items=4
+2026-12-19 23:14:14,827 | INFO | extract | BRONZE_SAVED date=2026-11-03 pages=8 total_items=144 dir=C:\Users\ramil\Desktop\de-w4-2026201239\bronze\2026-11-03
+2026-12-19 23:15:33,844 | INFO | transform | SILVER_SAVED date=2026-11-03 rows=144 path=C:\Users\ramil\Desktop\de-w4-2026201239\silver\day=2026-11-03\readings.parquet
+2026-12-19 23:15:33,857 | INFO | transform | GOLD_PREPARED date=2026-11-03 rows=6 path=C:\Users\ramil\Desktop\de-w4-2026201239\gold\day=2026-11-03\daily_summary.parquet
+2026-12-19 23:16:50,985 | INFO | load | LOAD_DONE date=2026-11-03 day_rows=6 total_rows=6
+2026-12-19 23:16:52,421 | INFO | load | LOAD_DONE date=2026-11-03 day_rows=6 total_rows=6
